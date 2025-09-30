@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 /*////////////////////////
     Table of Contents
     1. Global Styles
@@ -14,18 +16,139 @@
 
 /* ------------------------------- 1. Global Styles -------------------------------- */
 
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --chrysler-blue: #5722cdff;
+    --majorelle-blue: #4b49e8ff;
+    --big-words-magnolia: #f2f0ffff;
+    --french-rose: #ed4385ff;
+    --standard-text-night: #0c0c0cff;
+    --background-lightgrey: #f3f6f9;
+    --service-tile-text-grey: #7a7a7a;
+    --header-text-white: white;
+}
+
+a,
+a:hover,
+a:visited {
+    text-decoration: none;
+    color: var(--header-text-white);
+}
+
+button {
+    background-color: var(--french-rose);
+    color: var(--header-text-white);
+    text-transform: uppercase;
+    font-family: "Roboto", sans-serif;
+    padding: 20px 30px;
+    border-radius: 30px;
+    border: 1px solid var(--majorelle-blue);
+    box-shadow: 0 1px 5px black;
+}
+
 /* ------------------------------- 2. Typography ----------------------------------- */
+
+body {
+    font-family: "Roboto", sans-serif;
+    color: var(--standard-text-night);
+}
+
+h1, h2 {
+    font-family: "Merriweather", serif;
+}
+
+h3 {
+    font-weight: 300;
+}
+
+p {
+    font-size: 12px;
+}
+
 
 /* ------------------------------- 3. Layout --------------------------------------- */
 
 /* --------------- 3.1 Reusables ----------------------- */
 
+
+
 /* --------------- 3.2 Other --------------------------- */
+
+
 
 /* ------------------------------- 4. Areas ---------------------------------------- */
 
 /* --------------- 4.1 Header ------------------------- */
 
+header {
+    background: #4B49E8FF;
+    background: linear-gradient(90deg, rgba(75, 73, 232, 1) 0%, rgba(87, 34, 205, 1) 100%);
+    color: var(--header-text-white);
+}
+
+.header-navigation {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 1rem;
+}
+
+.header-navigation ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    flex-basis: 500px;
+    gap: 25px;
+}
+
+.header-content-outer {
+    border: 2px dashed black;
+    flex-basis: 500px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 9rem;
+    text-align: center;
+}
+
+.header-content-inner {
+    /*border: 2px dashed yellow;*/
+    flex-basis: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+
+}
+
 /* --------------- 4.2 Introduction ------------------- */
 
+
+/* --------------- 4.3 Work ------------------- */
+
+
+/* --------------- 4.4 Services ------------------- */
+
+
+/* --------------- 4.5 Form ------------------- */
+
+
+/* --------------- 4.6 Footer ------------------- */
+
+footer {
+    text-align: center;
+}
+
 /* ------------------------------- 5. Media Queries -------------------------------- */
+
