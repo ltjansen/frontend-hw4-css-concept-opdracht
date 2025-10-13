@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 /*////////////////////////
     Table of Contents
     1. Global Styles
@@ -14,18 +16,406 @@
 
 /* ------------------------------- 1. Global Styles -------------------------------- */
 
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --chrysler-blue: #5722cdff;
+    --majorelle-blue: #4b49e8ff;
+    --big-words-magnolia: #f2f0ffff;
+    --french-rose: #ed4385ff;
+    --standard-text-night: #0c0c0cff;
+    --background-lightgrey: #f3f6f9;
+    --service-tile-text-grey: #7a7a7a;
+    --header-text-white: white;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    color: var(--standard-text-night);
+}
+
+
+
 /* ------------------------------- 2. Typography ----------------------------------- */
+
+h1, h2 {
+    font-family: "Merriweather", serif;
+}
+
+h3 {
+    font-weight: 300;
+}
+
+p {
+    font-size: 14px;
+}
+
+button, input {
+    font-family: inherit;
+}
 
 /* ------------------------------- 3. Layout --------------------------------------- */
 
 /* --------------- 3.1 Reusables ----------------------- */
 
+.section-outer {
+    /*border: 2px dashed deeppink;*/
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.section-inner {
+    /*border: 2px dashed orange;*/
+    flex-basis: 650px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin: 0 2rem;
+}
+
 /* --------------- 3.2 Other --------------------------- */
+
+a,
+a:hover,
+a:visited {
+    text-decoration: none;
+}
+
+button {
+    background-color: var(--french-rose);
+    color: var(--header-text-white);
+    text-transform: uppercase;
+    font-family: "Roboto", sans-serif;
+    padding: 16px 30px;
+    border-radius: 30px;
+    border: 1px solid var(--majorelle-blue);
+    box-shadow: 0 1px 5px black;
+}
+
+button:hover {
+    cursor: pointer;
+}
 
 /* ------------------------------- 4. Areas ---------------------------------------- */
 
 /* --------------- 4.1 Header ------------------------- */
 
+header {
+    background: #4B49E8FF;
+    background: linear-gradient(90deg, rgba(75, 73, 232, 1) 0%, rgba(87, 34, 205, 1) 100%);
+    color: var(--header-text-white);
+    position: relative;
+}
+
+.header-navigation {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 1rem;
+}
+
+.header-navigation ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    flex-basis: 370px;
+    gap: 10px;
+}
+
+header .section-outer {
+    padding: 3rem 2rem 10rem 2rem;
+}
+
+.header-image {
+    position: absolute;
+    bottom: 0;
+    height: 65px;
+    width: 40px;
+}
+
+li > a {
+    color: var(--header-text-white);
+}
+
 /* --------------- 4.2 Introduction ------------------- */
 
+.link-introduction {
+    color: var(--majorelle-blue);
+}
+
+/*nu neem ik veel properties van de .section-inner (reusable) over, omdat ik geen goede andere
+manier kon vinden om specifiek deze inner section van intro aan te spreken*/
+.section-inner-intro {
+    /*border: 2px dashed orange;*/
+    flex-basis: 650px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    padding: 3rem 0;
+    margin: 0 2rem;
+}
+
+.section-inner-intro h2 {
+    color: var(--majorelle-blue);
+}
+
+.section-inner-intro p {
+    padding: 3rem 0 0 0;
+}
+
+
+/* --------------- 4.3 Work ------------------- */
+
+#case-studies {
+    background-color: var(--background-lightgrey);
+}
+
+.section-inner-case_studies {
+    flex-basis: 100%;
+    /*border: 2px dashed green;*/
+    color: var(--standard-text-night);
+    margin: 0 2rem 5rem 2rem;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+}
+
+.section-inner-case_studies a {
+    color: var(--majorelle-blue);
+    cursor: pointer;
+    text-transform: uppercase;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.case-article {
+    /*border: 2px dashed blue;*/
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 4rem 0;
+    gap: 4rem;
+}
+
+.case-article:nth-child(even) {
+    flex-direction: row-reverse;
+    margin: 0;
+    padding: 4rem 5rem 4rem 0;
+}
+
+.cases-text {
+    flex-basis: 290px;
+    /*border: 2px dashed black;*/
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 25px;
+    margin: 0 0 0 4rem;
+}
+
+.cases-text img {
+    height: 6px;
+    width: 57px;
+}
+
+.cases-image {
+    width: 60%;
+}
+
+.cases-image img {
+    width: 100%;
+    box-shadow: 0 20px 20px lightgrey;
+}
+
+/* --------------- 4.4 Services ------------------- */
+
+.section-inner-services {
+    /*border: 2px dashed greenyellow;*/
+    flex-basis: 100%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin: 4rem 2rem;
+    flex-wrap: wrap;
+}
+
+.service-tile {
+    flex-basis: 320px;
+    height: 300px;
+    box-shadow: 0 5px 5px lightgrey;
+
+    border: 1px solid var(--majorelle-blue);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: left;
+    gap: 1rem;
+    padding: 20px 30px;
+}
+
+.service-tile img {
+    width: 60px;
+    height: 60px;
+}
+
+.service-tile h3 {
+    color: var(--majorelle-blue);
+    font-family: "Merriweather", serif;
+    font-weight: 600;
+}
+
+/* --------------- 4.5 Form ------------------- */
+
+#contact-us {
+    color: var(--header-text-white);
+}
+
+.section-outer-form {
+    background: #4B49E8FF;
+    background: linear-gradient(90deg, rgba(75, 73, 232, 1) 0%, rgba(87, 34, 205, 1) 100%);
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 6rem 0 3rem 0;
+}
+
+.section-inner-form {
+    /*border: 2px dashed orange;*/
+    flex-basis: 600px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin: 0 2rem;
+}
+
+.section-inner-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 0;
+}
+
+.section-inner-form h4 {
+    color: var(--header-text-white);
+    font-weight: 300;
+    font-size: 13px;
+}
+
+.section-inner-form label {
+    color: var(--header-text-white);
+    font-size: 11px;
+    text-align: left;
+}
+
+.section-inner-form input {
+    padding: 7px 7px;
+}
+
+.section-inner-form button {
+    padding: 16px 50px;
+    align-self: center;
+}
+
+.section-inner-form textarea {
+    font-family: inherit;
+    padding: 7px 7px;
+}
+
+/* --------------- 4.6 Footer ------------------- */
+
+footer {
+    text-align: center;
+    background-color: black;
+    color: white;
+    font-weight: 300;
+    padding: 1.25rem 0;
+}
+
+footer p {
+    font-size: 11px;
+}
+
 /* ------------------------------- 5. Media Queries -------------------------------- */
+
+@media screen and (max-width: 768px) {
+    .header-navigation {
+        justify-content: space-evenly;
+        font-size: 14px;
+    }
+
+    .section-inner-intro h2 {
+        font-size: 20px;
+    }
+
+    .section-inner-case_studies {
+        flex-basis: 100%;
+        color: var(--standard-text-night);
+        margin: 4rem 1rem 3rem 1rem;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: left;
+    }
+
+    .case-article {
+        width: 100%;
+        flex-direction: column-reverse;
+        padding: 0;
+        gap: 0;
+    }
+
+    .case-article:nth-child(even) {
+        flex-direction: column-reverse;
+        margin: 0;
+        padding: 0;
+    }
+
+    .cases-text {
+        margin: 0;
+    }
+
+    .cases-image {
+        width: 100%;
+    }
+
+}
